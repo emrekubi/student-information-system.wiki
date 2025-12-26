@@ -18,5 +18,8 @@ Getting started with the project, setting up the GitHub repository, and planning
 
 ## Who did what
 - **Emre**: Repository setup, branch strategy planning, documentation organization.
-- **Ezgi**: Initial C++ project structure, `CMakeLists.txt` setup, basic test files.
+- **Ezgi (C++ Developer)**:
+  - Created and verified the initial C++ project structure.
+  - Tested CMake-based build process on Ubuntu terminal.
+  - Contributed to early project setup and planning discussions.
 - **Hilal**: Docker and CI research for upcoming Docker and DevOps setup.
