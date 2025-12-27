@@ -24,7 +24,11 @@ and prepare the infrastructure for Week 3 C++ development.
 ## Who did what
 - **Emre**: Wiki management, project board updates, issue coordination.
 - **Hilal**: Dockerfile, Docker Compose, Docker Hub image creation, CI research.
-- **Ezgi**: CMake test fixes, Docker build troubleshooting, local container testing.
+- **Ezgi (C++ Developer)**:
+  - Verified Dockerized C++ application build using CMake.
+  - Tested PostgreSQL database connectivity from application container.
+  - Executed Docker Compose setup on Ubuntu terminal.
+  - Performed build and runtime troubleshooting during Week 2.
 
 ## Outcome
 - Both containers run successfully using docker-compose.
