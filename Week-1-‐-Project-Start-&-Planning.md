@@ -22,4 +22,4 @@ Getting started with the project, setting up the GitHub repository, and planning
   - Created and verified the initial C++ project structure.
   - Tested CMake-based build process on Ubuntu terminal.
   - Contributed to early project setup and planning discussions.
-- **Hilal**: Docker and CI research for upcoming Docker and DevOps setup.
+- **Hilal(Docker and DevOps Engineer)**: Docker and CI research for upcoming Docker and DevOps setup.
