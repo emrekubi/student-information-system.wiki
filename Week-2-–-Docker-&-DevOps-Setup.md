@@ -4,7 +4,7 @@ Week 2 focuses on containerizing the Student Information System and establishing
 
 ---
 
-## System Architecture (Week 2)
+## System Architecture for DevOps (Week 2)
 
 The system is composed of two main services running in separate Docker containers:
 
@@ -36,7 +36,7 @@ Both services communicate over a dedicated Docker network defined in `docker-com
 
 ---
 
-## Public Docker Hub Images (Week 2)
+## Public Docker Hub Images 
 
 To ensure reproducibility and easy setup, public Docker images were built and pushed to Docker Hub:
 
@@ -47,7 +47,7 @@ These images allow the system to be run without building locally if desired.
 
 ---
 
-## How to Run (Week 2)
+## How to Run 
 
 ### 1) Create the environment file
 
@@ -78,7 +78,7 @@ docker compose up --build app
 
 This command builds the C++ application image using the custom Dockerfile and starts the application container. During the build process, the application is compiled using CMake and the resulting sis_app binary is executed inside the container.
 
-## Build Configuration Note (Week 2)
+## Build Configuration Note
 During Docker image creation, the build initially failed due to test targets being compiled inside the container environment where test source files may not always be available. To resolve this issue without modifying the existing C++ project structure, a CMake build option was introduced.
 
 Docker builds explicitly disable test compilation using the following configuration:
@@ -89,8 +89,8 @@ Docker builds explicitly disable test compilation using the following configurat
 
 This ensures that Docker image builds remain stable and reproducible while preserving full test support for local development and CI workflows.
 
-## CI Integration (Week 2)
-As part of Week 2, GitHub Actions workflows were added to automate build validation. These workflows perform the following checks:
+## CI Integration 
+ GitHub Actions workflows were added to automate build validation
 
 - CMake configure and build validation
 - Dockerfile build verification on pull requests targeting the develop branch
