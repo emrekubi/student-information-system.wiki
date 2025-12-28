@@ -25,9 +25,9 @@ and prepare the infrastructure for Week 3 C++ development.
 
 ## Who did what
 - **Emre**:
-- Wiki management and documentation updates
-- Project board planning and progress tracking
-- Issue coordination and pull request management
+   - Wiki management and documentation updates
+   - Project board planning and progress tracking
+   - Issue coordination and pull request management
 - **Hilal**: 
    - Containerizing the C++ application and PostgreSQL database using Docker.
    - Implemented and configured Docker Compose for multi-service orchestration and runtime setup.
