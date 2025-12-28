@@ -3,14 +3,16 @@ Containerize the Student Information System using Docker and Docker Compose,
 and prepare the infrastructure for Week 3 C++ development.
 
 ## What was done
-- PostgreSQL database container was configured.
-- C++ application was containerized using a custom Dockerfile.
-- Docker Compose file was created to run both services together.
-- Inter-container network communication was configured.
-- Environment variables were defined using `.env` files.
-- Docker images were built and pushed to Docker Hub.
-- CI workflows were added using GitHub Actions.
-
+- C++ application was containerized using a custom Dockerfile. 
+- Designed a Docker-based architecture separating the C++ application and PostgreSQL database into independent containers.
+- Configured the PostgreSQL container with environment variables, persistent volume storage, and healthcheck support.
+- Containerized the C++ application using a custom Dockerfile with a CMake-based build process.
+- Created a Docker Compose setup to run both services together with inter-container network communication.
+- Verified database container health and connectivity using a `SELECT 1` query.
+- Managed environment configuration using `.env` and `.env.example` files.
+- Built and pushed public Docker images for both the application (`hilalb/sis-app:week2`) and database (`hilalb/sis-db:week2`) to Docker Hub.
+- Added GitHub Actions CI workflows to validate CMake and Docker builds on pull requests to the `develop` branch.
+``
 ## PRs / Issues
 - Dockerfile and docker-compose setup  
   https://github.com/emrekubi/student-information-system/pull/13
@@ -22,8 +24,16 @@ and prepare the infrastructure for Week 3 C++ development.
   https://github.com/emrekubi/student-information-system/pull/16
 
 ## Who did what
-- **Emre**: Wiki management, project board updates, issue coordination.
-- **Hilal**: Dockerfile, Docker Compose, Docker Hub image creation, CI research.
+- **Emre**:
+- Wiki management and documentation updates
+- Project board planning and progress tracking
+- Issue coordination and pull request management
+- **Hilal**: 
+   - Containerizing the C++ application and PostgreSQL database using Docker.
+   - Implemented and configured Docker Compose for multi-service orchestration and runtime setup.
+   - Built, tagged, and published application and database container images to Docker Hub.
+   - Diagnosed and resolved Docker build and configuration-related issues.
+   - Designed and integrated CI workflows using GitHub Actions for automated build validation.
 - **Ezgi (C++ Developer)**:
   - Verified Dockerized C++ application build using CMake.
   - Tested PostgreSQL database connectivity from application container.
