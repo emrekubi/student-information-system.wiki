@@ -40,8 +40,8 @@ Both services communicate over a dedicated Docker network defined in `docker-com
 
 To ensure reproducibility and easy setup, public Docker images were built and pushed to Docker Hub:
 
-- **Application Image:** `hilalb/sis-app:week2`
-- **Database Image:** `hilalb/sis-db:week2`
+- **Application Image:** (https://hub.docker.com/r/emrekubi/student-app)
+- **Database Image:** https://hub.docker.com/r/emrekubi/student-app
 
 These images allow the system to be run without building locally if desired.
 
