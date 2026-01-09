@@ -12,7 +12,7 @@ Implemented features include:
 4. Student record update
 5. Student record deletion
 6. Input validation and basic error handling
-7. These features form a complete CRUD (Create, Read, Update, Delete) workflow for managing student data.
+These features form a complete CRUD (Create, Read, Update, Delete) workflow for managing student data.
 
 ### Database Operations
 
