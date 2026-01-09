@@ -23,7 +23,8 @@ Key implementation details:
 - SQL queries are executed from the C++ application using libpq
 - Transactions ensure data consistency during create and update operations
 - Query results are parsed and displayed via the CLI interface
-- Database connection lifecycle is managed safely within the application
+- Database connection lifecycle is managed safely within the application.
+
 This guarantees data integrity and reliable persistence.
 
 ### End-to-End System Validation
