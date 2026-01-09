@@ -42,20 +42,25 @@ This validates that the system behaves correctly in a containerized environment.
 ### Documentation & Project Cleanup
 
 Final documentation updates were completed to ensure clarity and usability.
+
 Completed tasks:
-Updated README.md with final setup and usage instructions
-Verified INSTALL.md for clean project installation steps
-Cleaned unused configuration and temporary files
-Ensured consistent naming and folder structure
-Final review of Dockerfile, docker-compose.yml, and CI workflows
+
+1. Updated README.md with final setup and usage instructions
+2. Verified INSTALL.md for clean project installation steps
+3. Cleaned unused configuration and temporary files
+4. Ensured consistent naming and folder structure
+5. Final review of Dockerfile, docker-compose.yml, and CI workflows
 
 ### CI/CD Final Validation
 
 CI pipelines were executed successfully before final submission.
+
 Verified workflows:
-CMake build validation
-Docker image build verification
-Pull request checks on develop and main branches
+
+- CMake build validation
+- Docker image build verification
+- Pull request checks on develop and main branches.
+
 This ensures that the project is stable and reproducible.
 
 ### PRs / Issues
