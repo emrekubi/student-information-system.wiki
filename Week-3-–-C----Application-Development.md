@@ -1,6 +1,7 @@
 Week 3 focuses on developing the core C++ application logic of the Student Information System and integrating it with the Docker-based infrastructure prepared in Week 2.
 
 **## Application Scope (Week 3)**
+
 The primary goal of this week is to implement the foundational structure of the Student Information System as a C++ command-line application.
 The application is designed to:
 Run inside a Docker container
@@ -9,6 +10,7 @@ Provide a menu-driven interface for user interaction
 Prepare the system for full CRUD functionality
 
 **## C++ Application Structure**
+
 The C++ application follows a modular structure to ensure maintainability and scalability.
 Key components include:
 Main application entry point
@@ -19,6 +21,7 @@ Utility and configuration handling
 The application is compiled using **CMake** and produces the sis_app binary, which is executed inside the application container.
 
 **## Database Integration**
+
 PostgreSQL integration was implemented using the native PostgreSQL client library (libpq).
 Key points:
 Database connection parameters are passed via environment variables
@@ -28,6 +31,7 @@ Successful connection is verified before executing application logic
 This ensures reliable communication between the C++ application and the database container.
 
 **## Docker Runtime Validation**
+
 The C++ application was tested entirely within the Docker environment.
 Validation steps included:
 Building the application container using Docker Compose
@@ -38,6 +42,7 @@ Monitoring container logs for runtime errors
 This confirms that the application behaves consistently across environments.
 
 **## Development Workflow**
+
 During Week 3, development followed a container-first approach:
 Code changes were built and tested inside Docker
 Docker Compose was used to orchestrate services
@@ -45,12 +50,14 @@ Runtime behavior was validated using container logs and CLI output
 CI pipelines ensured build stability for C++ and Docker configurations
 
 **## PRs / Issues**
+
 C++ application core implementation and database integration
 https://github.com/emrekubi/student-information-system/pull/17
 Dockerfile updates for C++ runtime support
 https://github.com/emrekubi/student-information-system/pull/18
 
 **## Who did what**
+
 Emre (Project Manager):
 Managed Week 3 Wiki documentation
 Coordinated development tasks and timelines
@@ -66,6 +73,7 @@ Assisted with container networking and debugging
 Verified Docker Compose orchestration and service communication
 
 **## Outcome**
+
 The C++ application runs successfully inside a Docker container
 PostgreSQL database connectivity is verified
 Application structure is ready for full CRUD implementation
