@@ -74,11 +74,7 @@ During Week 3, development followed a container-first approach:
 - Coordinated development tasks and timelines  
 - Reviewed pull requests and ensured milestone completion  
 
-**Ezgi (C++ Developer):**
-- Implemented the C++ application structure  
-- Developed the menu-based application flow  
-- Integrated PostgreSQL connectivity using libpq  
-- Tested application logic inside Docker containers  
+**Ezgi (C++ Developer):** 
 
 **Hilal (Docker & DevOps Engineer):**
 - Updated Dockerfiles for C++ application runtime  
