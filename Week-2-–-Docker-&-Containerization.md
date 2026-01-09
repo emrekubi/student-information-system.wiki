@@ -23,6 +23,11 @@ and prepare the infrastructure for Week 3 C++ development.
 - CI: GitHub Actions build and docker workflows  
   https://github.com/emrekubi/student-information-system/pull/16
 
+### Public Docker Hub Images
+
+- Application Image: https://hub.docker.com/r/emrekubi/student-app
+
+
 ## Who did what
 - **Emre**:
    - Wiki management and documentation updates
