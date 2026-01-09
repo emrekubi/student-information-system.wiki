@@ -1,3 +1,5 @@
+### Goal
+
 Week 3 focuses on developing the core C++ application logic of the Student Information System and integrating it with the Docker-based infrastructure prepared in Week 2.
 
 **## Application Scope (Week 3)**
