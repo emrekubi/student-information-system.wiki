@@ -68,21 +68,21 @@ https://github.com/emrekubi/student-information-system/pull/20
 
 Emre (Project Manager):
 
-Final Wiki updates and documentation review
-Coordinated final submissions and deadlines
-Reviewed and merged final pull requests
+- Final Wiki updates and documentation review
+- Coordinated final submissions and deadlines
+- Reviewed and merged final pull requests
 
 Ezgi (C++ Developer):
 
-Implemented full CRUD functionality
-Added input validation and error handling
-Tested database operations end-to-end
+- Implemented full CRUD functionality
+- Added input validation and error handling
+- Tested database operations end-to-end
 
 Hilal (Docker & DevOps Engineer):
 
-Verified Docker Compose stability
-Finalized Docker images and runtime setup
-Ensured CI workflows passed successfully
+- Verified Docker Compose stability
+- Finalized Docker images and runtime setup
+- Ensured CI workflows passed successfully
 
 ### Outcome
 
