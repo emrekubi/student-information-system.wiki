@@ -1,102 +1,64 @@
+## Week 4 – Finalization & Project Delivery
+
 ### Goal
+Week 4 focuses on finalizing the Student Information System, ensuring system stability, completing documentation, validating Docker Hub images, and preparing the project for final submission and presentation.
 
-Week 4 focuses on completing the Student Information System, finalizing core functionalities, validating the full system workflow, and preparing the project for final submission and evaluation.
+### Application Scope (Week 4)
+The primary goal of this week is to complete the system and prepare it for delivery.  
+The focus areas include:
 
-### Final Application Features (Week 4)
+- Finalizing CRUD functionality  
+- Stabilizing Docker Compose setup  
+- Verifying CI/CD pipelines  
+- Completing documentation  
+- Preparing demo and submission artifacts  
 
-During this week, the C++ application was completed with essential Student Information System functionalities.
-Implemented features include:
-1. Menu-driven command-line interface
-2. Student record creation
-3. Student record listing
-4. Student record update
-5. Student record deletion
-6. Input validation and basic error handling.
+### Final Feature Completion
+During this week, the following tasks were completed:
 
-These features form a complete CRUD (Create, Read, Update, Delete) workflow for managing student data.
+- Finalized C++ CRUD backend implementation  
+- Cleaned and stabilized application logic  
+- Ensured consistent behavior across local and containerized environments  
+- Verified memory-safe execution and error handling  
 
-### Database Operations
+### Docker & CI Validation
+Final system validation was performed using Docker and GitHub Actions.
 
-All CRUD operations are executed directly on the PostgreSQL database. 
-
-Key implementation details:
-- SQL queries are executed from the C++ application using libpq
-- Transactions ensure data consistency during create and update operations
-- Query results are parsed and displayed via the CLI interface
-- Database connection lifecycle is managed safely within the application.
-
-This guarantees data integrity and reliable persistence.
-
-### End-to-End System Validation
-
-The full system was tested end-to-end using Docker Compose.
 Validation steps included:
-1. Starting all services using docker compose up
-2. Verifying PostgreSQL container health
-3. Running the C++ application inside the application container
-4. Executing all CRUD operations via the CLI menu
-5. Confirming data persistence across container restarts.
 
-This validates that the system behaves correctly in a containerized environment.
+- Running the full system using Docker Compose  
+- Verifying PostgreSQL container health and persistence  
+- Validating application container startup  
+- Ensuring all GitHub Actions workflows complete successfully  
+- Confirming no failing pipelines before submission  
 
-### Documentation & Project Cleanup
+### Documentation Finalization
+All project documentation was reviewed and finalized:
 
-Final documentation updates were completed to ensure clarity and usability.
-
-Completed tasks:
-
-1. Updated README.md with final setup and usage instructions
-2. Verified INSTALL.md for clean project installation steps
-3. Cleaned unused configuration and temporary files
-4. Ensured consistent naming and folder structure
-5. Final review of Dockerfile, docker-compose.yml, and CI workflows
-
-### CI/CD Final Validation
-
-CI pipelines were executed successfully before final submission.
-
-Verified workflows:
-
-- CMake build validation
-- Docker image build verification
-- Pull request checks on develop and main branches.
-
-This ensures that the project is stable and reproducible.
+- README.md updated with system overview and Docker Hub links  
+- INSTALL.md finalized with step-by-step setup instructions  
+- MANUAL.md completed for end-user guidance  
+- Wiki pages updated for all project weeks  
 
 ### PRs / Issues
+- Final Submission Checklist  
+  https://github.com/emrekubi/student-information-system/issues/39  
 
-Final C++ CRUD implementation
+- Prepare Demo Scenario and Presentation Flow  
+  https://github.com/emrekubi/student-information-system/issues/38  
 
-https://github.com/emrekubi/student-information-system/pull/19
+- Verify Docker Hub Images and Accessibility  
+  https://github.com/emrekubi/student-information-system/issues/37  
 
-Documentation finalization and cleanup
+- Final Documentation Review (README, INSTALL, MANUAL)  
+  https://github.com/emrekubi/student-information-system/issues/36  
 
-https://github.com/emrekubi/student-information-system/pull/20
+- Finalize production Docker Compose configuration  
+  https://github.com/emrekubi/student-information-system/pull/40  
 
-### Who did what
+### Public Docker Hub Images
+- C++ Application Image  
+  https://hub.docker.com/r/ezgierdoganfbu/sis-project-app  
 
-Emre (Project Manager):
-
-- Final Wiki updates and documentation review
-- Coordinated final submissions and deadlines
-- Reviewed and merged final pull requests
-
-Ezgi (C++ Developer):
-
-- Implemented full CRUD functionality
-- Added input validation and error handling
-- Tested database operations end-to-end
-
-Hilal (Docker & DevOps Engineer):
-
-- Verified Docker Compose stability
-- Finalized Docker images and runtime setup
-- Ensured CI workflows passed successfully
-
-### Outcome
-
-- Fully functional Student Information System
-- Complete CRUD support via C++ CLI application
-- Stable Docker-based runtime environment
-- Verified CI pipelines
-- Project is ready for final evaluation and delivery
+- Alternative Application Image  
+  https://hub.docker.com/r/emrekubi/student-app
