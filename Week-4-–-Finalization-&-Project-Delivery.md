@@ -35,7 +35,8 @@ Validation steps included:
 2. Verifying PostgreSQL container health
 3. Running the C++ application inside the application container
 4. Executing all CRUD operations via the CLI menu
-5. Confirming data persistence across container restarts
+5. Confirming data persistence across container restarts.
+
 This validates that the system behaves correctly in a containerized environment.
 
 ### Documentation & Project Cleanup
