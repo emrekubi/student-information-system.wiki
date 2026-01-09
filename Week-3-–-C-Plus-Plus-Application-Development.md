@@ -76,22 +76,22 @@ https://github.com/emrekubi/student-information-system/pull/18
 
 Emre (Project Manager):
 
-Managed Week 3 Wiki documentation
-Coordinated development tasks and timelines
-Reviewed pull requests and ensured milestone completion
+- Managed Week 3 Wiki documentation.
+- Coordinated development tasks and timelines.
+- Reviewed pull requests and ensured milestone completion.
 
 Ezgi (C++ Developer):
 
-Implemented the C++ application structure
-Developed the menu-based application flow
-Integrated PostgreSQL connectivity using libpq
-Tested application logic inside Docker containers
+- Implemented the C++ application structure.
+- Developed the menu-based application flow.
+- Integrated PostgreSQL connectivity using libpq.
+- Tested application logic inside Docker containers.
 
 Hilal (Docker & DevOps Engineer):
 
-Updated Dockerfiles for C++ application runtime
-Assisted with container networking and debugging
-Verified Docker Compose orchestration and service communication
+- Updated Dockerfiles for C++ application runtime.
+- Assisted with container networking and debugging.
+- Verified Docker Compose orchestration and service communication.
 
 ### Outcome
 
