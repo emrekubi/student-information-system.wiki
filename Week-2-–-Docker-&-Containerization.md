@@ -25,10 +25,10 @@ and prepare the infrastructure for Week 3 C++ development.
 
 ### Public Docker Hub Images
 
- https://hub.docker.com/repository/docker/hilalb/student-information-system-postgres 
- https://hub.docker.com/repository/docker/hilalb/student-information-system-app
- https://hub.docker.com/r/ezgierdoganfbu/sis-project-app
- https://hub.docker.com/r/emrekubi/student-app
+ - https://hub.docker.com/repository/docker/hilalb/student-information-system-postgres 
+ - https://hub.docker.com/repository/docker/hilalb/student-information-system-app
+ - https://hub.docker.com/r/ezgierdoganfbu/sis-project-app
+ - https://hub.docker.com/r/emrekubi/student-app
 
 
 ## Who did what
