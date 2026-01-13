@@ -10,7 +10,7 @@ and prepare the infrastructure for Week 3 C++ development.
 - Created a Docker Compose setup to run both services together with inter-container network communication.
 - Verified database container health and connectivity using a `SELECT 1` query.
 - Managed environment configuration using `.env` and `.env.example` files.
-- Built and pushed public Docker images for both the application (`[hilalb/sis-app:week2](https://hub.docker.com/repository/docker/hilalb/student-information-system-app/general)`) and database (`[hilalb/sis-db:week2](https://hub.docker.com/repository/docker/hilalb/student-information-system-postgres/general)`) to Docker Hub.
+- Built and pushed public Docker images for both the application (``) and database (``) to Docker Hub.
 - Added GitHub Actions CI workflows to validate CMake and Docker builds on pull requests to the `develop` branch.
 ``
 ## PRs / Issues
